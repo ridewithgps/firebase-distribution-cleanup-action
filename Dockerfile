@@ -6,7 +6,7 @@ COPY entrypoint.sh /entrypoint.sh
 COPY cleanup.py /cleanup.py
 
 RUN apk add python3
-RUN pip3 install google-auth google-api-python-client
+RUN pip3 install google-auth google-api-python-client packaging 
 
 # Code file to execute when the docker container starts up (`entrypoint.sh`)
 ENTRYPOINT ["/entrypoint.sh"]
